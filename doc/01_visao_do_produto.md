@@ -14,6 +14,7 @@ Para definirmos bem os limites do nosso MVP:
 
 ### É
 - Uma plataforma digital híbrida (atendimento físico e online) de saúde integrativa (Nutrição, Estética e Psicologia).
+
 - Uma ferramenta de acompanhamento contínuo da evolução de pacientes.
 - Um canal de entrada para novos pacientes iniciarem sua jornada de saúde de onde estiverem.
 
