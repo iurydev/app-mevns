@@ -1,0 +1,50 @@
+Projeto mevns
+
+Esse bloco de texto é o ponta pé inicial do app chamado mevns (melhor estilo de vida natural saudável) que vamos criar.
+
+aqui vamos apenas criar o escopo inicial da ideia sem detalhes técnicos.
+
+Tudo deve ser documentado em pasta com arquivos .md
+
+Basicamente é como estivéssemos fazendo a Lean Inception, eu e você, vamos definir as personas, cenários, MVP e etc.
+
+Vou adicionar a baixo tudo que sei até agora do app para iniciarmos nossa Lean Inception, com base nisso me questione, me diga o que mais precisa, comece a criar as personar e o que mais for necessário.
+
+Vamos lá.
+
+De onde surgiu a ideia?
+R: Uma Esteticista/ Psicóloga e nutricionista chamada Milena Carvalho, com muitos anos de experiência e com clínica própria, oferece diversos serviços de saúde física e mental em sua clínica. Porém todos os serviços são realizados de forma presencial, claro que ocorre campanhas nas redes sociais para captar cliente e etc, mas de forma online atualmente só é possível marcar exames, verificar os dias de pegar medicamentos, realizar pagamentos, tudo de forma manual por meio da sua atendente que trabalho no whatsapp.
+
+Teste em vista o objetivo de ampliar os atendimentos da clínica e passar a ser um negocio digital e não só físico, surge a ideal de levar os serviços até então apenas presencias para um app, o mevns.
+
+Um app no qual os já clientes podem realizar diversos serviços que já funcionando no whatsapp e presencial, porém de forma mais eficiente. Mas não se limitando a cliente já existentes, os não clientes também poderão iniciar sua jornada de vida saudável já no próprio app sem ter que ir presencialmente logo de inicio.
+Os não cliente poderão já realizar cadastro, consulta online, indicação de medicamentos de ajuda imediata que não precisa de exames clínicos, como vitaminas, poderão receber receitas de dietas, ajuda psicológica e caso necessário, claro também já agendar suas consulta.
+O app será capaz de mostra uma visão geral da evolução do paciente, de onde eu saiu para onde eles está indo, enviado alertas de consultas, receitas a vencer, quando o remédio estiver acabando, gerenciamento de gastos com os planos e etc.
+Uma breve descrição sobre um dos planos de acompanhamento mais famosos da clínica que é o AFINE-SE, programa de emagrecimento aonde a doutora está acompanhando e todos os aspectos a vida da pessoal, dieta, academia, procedimento estéticos, com suporte online e presencial.
+
+Agora falando dos planos do app:
+Plano free: Permite cadastro, serviços mais básicos (Ainda vamos definir), agendamento de consultas online e presencial, mas não permite um gerenciamento profundo do estilo e nem entrada nos modelos de acompanhamento personalizados criados pela doutora como o AFINE-SE (termos outros) que o principal plano da clínica.
+Plano pro: Tudo que vai ter no free + acesso aos programas personalizados como por exemplo o Afine-se.
+
+Agora já falando da usabilidade do app.
+
+Além de ter a base para as funcionalidade para o usuário citadas anteriormente, precisamos do lado administrativo para que os médicos e técnicos possam operar.
+Teremos os perfis>
+ADM: Pode tudo
+Médico
+Atendente
+financeiro
+Paciente
+
+Serviços do lado administrativo (CRUD):
+Gerenciamento de serviços que são prestados no app
+Gerenciamento de Planos como por exemplo o afine-se
+Gerencimaneto de funcionários
+Gerenciamento de faturamento do app
+
+
+Como citado aqui anteriormente, ainda não vamos criar nada tecnicamento, apenas a estrutura de documentação do app, no estilo Lean Inception.
+
+O proximo passo sim vai ser começar a criar o escopo técnico, apenas termos a base da documentação inicial montada. 
+
+Vamos criar um projeto apenas por enquanto com a pasta doc, e tela teremos os arquimos .MD iniciais.
